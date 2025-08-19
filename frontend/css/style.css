@@ -1,0 +1,262 @@
+/* Material 3 Design Principles */
+:root {
+    --md-sys-color-primary: #6750A4;
+    --md-sys-color-on-primary: #FFFFFF;
+    --md-sys-color-primary-container: #EADDFF;
+    --md-sys-color-on-primary-container: #21005E;
+    --md-sys-color-secondary: #625B71;
+    --md-sys-color-on-secondary: #FFFFFF;
+    --md-sys-color-secondary-container: #E8DEF8;
+    --md-sys-color-on-secondary-container: #1E192B;
+    --md-sys-color-tertiary: #7D5260;
+    --md-sys-color-on-tertiary: #FFFFFF;
+    --md-sys-color-tertiary-container: #FFD8E4;
+    --md-sys-color-on-tertiary-container: #370B1E;
+    --md-sys-color-error: #B3261E;
+    --md-sys-color-on-error: #FFFFFF;
+    --md-sys-color-error-container: #F9DEDC;
+    --md-sys-color-on-error-container: #410E0B;
+    --md-sys-color-background: #FFFBFE;
+    --md-sys-color-on-background: #1C1B1F;
+    --md-sys-color-surface: #FFFBFE;
+    --md-sys-color-on-surface: #1C1B1F;
+    --md-sys-color-surface-variant: #E7E0EC;
+    --md-sys-color-on-surface-variant: #49454E;
+    --md-sys-color-outline: #79747E;
+    --md-sys-color-shadow: #000000;
+    --md-sys-color-inverse-surface: #313033;
+    --md-sys-color-inverse-on-surface: #F4EFF4;
+    --md-sys-color-inverse-primary: #D0BCFF;
+
+    /* Custom colors */
+    --correct-color: #4CAF50;
+    --incorrect-color: #F44336;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--md-sys-color-background);
+    color: var(--md-sys-color-on-background);
+    margin: 0;
+    padding: 0;
+    overflow: hidden; /* Disable scrolling */
+}
+
+/* Disable zoom */
+body, html {
+    touch-action: manipulation;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: var(--md-sys-color-primary);
+}
+
+.module {
+    background-color: var(--md-sys-color-surface);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.module-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.module-title {
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.module-status {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    border: 2px solid var(--md-sys-color-outline);
+}
+
+.module-status.correct {
+    background-color: var(--correct-color);
+    border-color: var(--correct-color);
+}
+
+.module-status.incorrect {
+    background-color: var(--incorrect-color);
+    border-color: var(--incorrect-color);
+}
+
+.module-content {
+    /* Add styles for module content here */
+}
+
+.clues-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 15px;
+    padding: 10px;
+    background-color: var(--md-sys-color-secondary-container);
+    border-radius: 8px;
+}
+
+.clue {
+    background-color: var(--md-sys-color-surface);
+    padding: 5px 10px;
+    border-radius: 16px;
+    font-size: 0.9rem;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+.gap-input {
+    border: 1px solid var(--md-sys-color-outline);
+    border-radius: 4px;
+    padding: 8px;
+    font-size: 1rem;
+    width: 120px;
+    text-align: center;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.gap-input:focus {
+    outline: none;
+    border-color: var(--md-sys-color-primary);
+    box-shadow: 0 0 0 2px var(--md-sys-color-primary-container);
+}
+
+.gap-input.correct {
+    border-color: var(--correct-color);
+    background-color: #e8f5e9;
+}
+
+.gap-input.incorrect {
+    border-color: var(--incorrect-color);
+    background-color: #ffebee;
+}
+
+/* Substitution Table Styles */
+.substitution-table {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.st-column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.st-item {
+    background-color: var(--md-sys-color-surface-variant);
+    color: var(--md-sys-color-on-surface-variant);
+    padding: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s, box-shadow 0.3s;
+    text-align: center;
+}
+
+.st-item:hover {
+    background-color: var(--md-sys-color-secondary-container);
+}
+
+.st-item.selected {
+    background-color: var(--md-sys-color-primary);
+    color: var(--md-sys-color-on-primary);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.st-answers div {
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 5px;
+}
+
+.st-answers .correct {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+}
+
+.st-answers .incorrect {
+    background-color: #ffebee;
+    color: #c62828;
+    text-decoration: line-through;
+}
+
+/* Changing Sentences Styles */
+.cs-question {
+    margin-bottom: 15px;
+}
+
+.cs-input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--md-sys-color-outline);
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.cs-input:focus {
+    outline: none;
+    border-color: var(--md-sys-color-primary);
+    box-shadow: 0 0 0 2px var(--md-sys-color-primary-container);
+}
+
+.cs-input.correct {
+    border-color: var(--correct-color);
+    background-color: #e8f5e9;
+}
+
+.cs-input.incorrect {
+    border-color: var(--incorrect-color);
+    background-color: #ffebee;
+}
+
+.correct-answer-text {
+    display: block;
+    margin-top: 5px;
+    font-size: 0.9rem;
+    color: var(--correct-color);
+}
+
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.score-container {
+    visibility: hidden;
+}
+
+#show-correct-answers-btn {
+    background-color: var(--md-sys-color-secondary-container);
+    color: var(--md-sys-color-on-secondary-container);
+    border: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#show-correct-answers-btn:hover {
+    background-color: var(--md-sys-color-secondary);
+    color: var(--md-sys-color-on-secondary);
+}

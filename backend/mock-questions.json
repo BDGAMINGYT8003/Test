@@ -1,0 +1,100 @@
+[
+    {
+        "id": 1,
+        "title": "Gap filling with clues",
+        "type": "gap-filling",
+        "data": {
+            "clues": ["apparent", "bad", "lie", "in", "sorts", "have", "of", "aware", "about", "cope"],
+            "paragraph": "Bangladesh (a) ______ in the southern part of Asia. She is now (b) ______ in the grip of all (c) ______ of pollutions like air, soil, and water pollution. The dwellers of the urban areas are the worst sufferers of such pollutions. The industrialization process in Bangladesh over the past decades (d) ______ created a significant number of jobs, but it has also led to (e) ______ environmental problems. We (f) ______ to be more conscious (g) ______ the environment. The government (h) ______ taken some measures to (i) ______ with this problem, but we need to raise (j) ______ among the people.",
+            "answers": ["lies", "apparently", "sorts", "has", "bad", "have", "about", "of", "cope", "awareness"]
+        }
+    },
+    {
+        "id": 2,
+        "title": "Substitution table",
+        "type": "substitution-table",
+        "data": {
+            "columns": [
+                ["Many of us", "By donating blood, we", "Blood donation", "Every man in sound health", "Donating blood"],
+                ["can", "will", "have", "is", "save"],
+                ["the life of dying patients.", "misconception about blood donation.", "cause no harm to us.", "a very noble deed.", "donate blood after every three months.", "bad for health."]
+            ],
+            "answers": [
+                "Many of us have misconception about blood donation.",
+                "By donating blood, we save the life of dying patients.",
+                "Blood donation is a very noble deed.",
+                "Every man in sound health can donate blood after every three months.",
+                "Donating blood will cause no harm to us."
+            ]
+        }
+    },
+    {
+        "id": 3,
+        "title": "Right form of Verbs",
+        "type": "right-form-of-verbs",
+        "data": {
+            "clues": ["promise", "contain", "be", "return", "finish", "agree", "want", "ask", "refuse", "compose"],
+            "paragraph": "A few days ago, I (a) ______ by a friend to (b) ______ a song for a cultural program. I (c) ______ to do so and (d) ______ the song in a few days. The song (e) ______ a message of hope and unity. The lyrics of the song (f) ______ a lot of positive messages. I (g) ______ to take any credit for the song, because I (h) ______ to dedicate it to the people. But the organizers (i) ______ with me and they (j) ______ my name in the credit list.",
+            "answers": ["was asked", "compose", "promised", "finished", "was", "containing", "refused", "wanted", "did not agree", "returned"]
+        }
+    },
+    {
+        "id": 4,
+        "title": "Changing sentences",
+        "type": "changing-sentences",
+        "data": {
+            "questions": [
+                { "sentence": "How charming a moonlit night is!", "instruction": "(Assertive)", "answer": "A moonlit night is very charming." },
+                { "sentence": "It presents a very beautiful sight.", "instruction": "(Exclamatory)", "answer": "What a beautiful sight it presents!" },
+                { "sentence": "It dazzles our eyes and soothes our heart.", "instruction": "(Negative)", "answer": "It not only dazzles our eyes but also soothes our hearts." },
+                { "sentence": "People of all ages enjoy a moonlit night.", "instruction": "(Interrogative)", "answer": "Don't people of all ages enjoy a moonlit night?" },
+                { "sentence": "The moon is the most beautiful thing in the sky.", "instruction": "(Comparative)", "answer": "The moon is more beautiful than any other thing in the sky." },
+                { "sentence": "A moonlit night is a very pleasant experience.", "instruction": "(Negative)", "answer": "A moonlit night is not an unpleasant experience at all." },
+                { "sentence": "I wish I could fly in the sky.", "instruction": "(Assertive)", "answer": "I have a desire to fly in the sky." },
+                { "sentence": "He is too weak to walk.", "instruction": "(Complex)", "answer": "He is so weak that he cannot walk." },
+                { "sentence": "Though he is poor, he is honest.", "instruction": "(Simple)", "answer": "In spite of his poverty, he is honest." },
+                { "sentence": "He is the best boy in the class.", "instruction": "(Positive)", "answer": "No other boy in the class is as good as he." }
+            ]
+        }
+    },
+    {
+        "id": 5,
+        "title": "Tag questions",
+        "type": "tag-questions",
+        "data": {
+            "clues": [],
+            "paragraph": "At present, everybody likes cricket, (a) ______? Students hardly miss watching this game, (b) ______? Nothing is more enjoyable to them than cricket, (c) ______? How exciting the game is! (d) ______? Let's play this game, (e) ______?",
+            "answers": ["don't they", "do they", "is it", "isn't it", "shall we"]
+        }
+    },
+    {
+        "id": 6,
+        "title": "Suffixes and Prefixes",
+        "type": "suffixes-prefixes",
+        "data": {
+            "clues": [],
+            "paragraph": "People are generally fond of glittering things. They are the (a) ______ (love) of surface. They are concerned with the (b) ______ (out) show of things and beings. They (c) ______ (hard) bother about the intrinsic value. This is a (d) ______ (real) bad practice. We should try to develop our (e) ______ (in) qualities.",
+            "answers": ["lovers", "outer", "hardly", "really", "inner"]
+        }
+    },
+    {
+        "id": 7,
+        "title": "Prepositions",
+        "type": "prepositions",
+        "data": {
+            "clues": [],
+            "paragraph": "If you want to derive the best (a) ______ your education, you should be devoted (b) ______ your studies. You should not be indifferent (c) ______ your studies. You should have a thirst (d) ______ knowledge. You should have a great respect (e) ______ your teachers.",
+            "answers": ["from", "to", "to", "for", "for"]
+        }
+    },
+    {
+        "id": 8,
+        "title": "Connectors/Linking words",
+        "type": "connectors",
+        "data": {
+            "clues": [],
+            "paragraph": "(a) ______ taking food, we should bear in mind (b) ______ we do not eat just to satisfy hunger. We eat (c) ______ we can preserve our health. (d) ______ we can preserve our health, we need to take a balanced diet. (e) ______, a balanced diet is a diet that contains all the necessary food values.",
+            "answers": ["While", "that", "so that", "As", "Thus"]
+        }
+    }
+]
